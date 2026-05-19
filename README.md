@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nikita2384/Nikitatanti/tree/main/0011-container-with-most-water/) | Medium |
+| [0056-merge-intervals](https://github.com/Nikita2384/Nikitatanti/tree/main/0056-merge-intervals/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nikita2384/Nikitatanti/tree/main/0881-boats-to-save-people/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -21,5 +22,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/Nikita2384/Nikitatanti/tree/main/0056-merge-intervals/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nikita2384/Nikitatanti/tree/main/0881-boats-to-save-people/) | Medium |
 <!---LeetCode Topics End-->
