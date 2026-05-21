@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nikita2384/Nikitatanti/tree/main/0011-container-with-most-water/) | Medium |
 | [0056-merge-intervals](https://github.com/Nikita2384/Nikitatanti/tree/main/0056-merge-intervals/) | Medium |
+| [0503-next-greater-element-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/Nikita2384/Nikitatanti/tree/main/0735-asteroid-collision/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nikita2384/Nikitatanti/tree/main/0881-boats-to-save-people/) | Medium |
 ## Two Pointers
@@ -52,9 +53,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0503-next-greater-element-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/Nikita2384/Nikitatanti/tree/main/0735-asteroid-collision/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0735-asteroid-collision](https://github.com/Nikita2384/Nikitatanti/tree/main/0735-asteroid-collision/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0503-next-greater-element-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0503-next-greater-element-ii/) | Medium |
 <!---LeetCode Topics End-->
