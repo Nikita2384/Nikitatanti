@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0213-house-robber-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0213-house-robber-ii/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/Nikita2384/Nikitatanti/tree/main/0735-asteroid-collision/) | Medium |
+| [0867-transpose-matrix](https://github.com/Nikita2384/Nikitatanti/tree/main/0867-transpose-matrix/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Nikita2384/Nikitatanti/tree/main/0881-boats-to-save-people/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0735-asteroid-collision](https://github.com/Nikita2384/Nikitatanti/tree/main/0735-asteroid-collision/) | Medium |
+| [0867-transpose-matrix](https://github.com/Nikita2384/Nikitatanti/tree/main/0867-transpose-matrix/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,4 +72,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0198-house-robber](https://github.com/Nikita2384/Nikitatanti/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Nikita2384/Nikitatanti/tree/main/0213-house-robber-ii/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0867-transpose-matrix](https://github.com/Nikita2384/Nikitatanti/tree/main/0867-transpose-matrix/) | Easy |
 <!---LeetCode Topics End-->
